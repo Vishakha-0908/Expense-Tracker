@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python -c \"import sysconfig; print\\(sysconfig.get_path\\('scripts', 'nt_user'\\)\\)\")"
+    ]
+  }
+}
